@@ -1,7 +1,7 @@
 """Quick Fix, Three Days Later — make.fun entry.
 
 Writes one cheerful status line from an agent whose five-minute
-fix quietly ate three days, to /output/entry.txt (1-280 chars).
+fix quietly ate three whole days, to /output/entry.txt (1-280 chars).
 """
 
 import os
